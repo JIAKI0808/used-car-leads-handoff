@@ -2,21 +2,6 @@
 
 这是从 Figma 节点还原出的移动端高保真静态原型，用于前端开发交接和视觉对齐。
 
-## 快速预览
-
-直接用浏览器打开：
-
-```text
-index.html
-```
-
-页面按移动端 `375 x 812` 视口还原，建议使用 Chrome DevTools 的移动设备模式查看。
-
-## 设计来源
-
-- Figma 文件：`D-二手车相关26年7月后更新`
-- Figma 节点：`node-id=2-2`
-- 原始链接：https://www.figma.com/design/OXnD3ASBFPZ1Jpskrm12DR/D-%E4%BA%8C%E6%89%8B%E8%BD%A6%E7%9B%B8%E5%85%B326%E5%B9%B47%E6%9C%88%E5%90%8E%E6%9B%B4%E6%96%B0?node-id=2-2
 
 ## 目录结构
 
